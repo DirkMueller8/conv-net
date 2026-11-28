@@ -1,0 +1,19 @@
+# environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# datasets, model weights, logs (large / regenerable)
+data/
+runs/
+checkpoints/*.pt
+
+# images are not published (own photos, dataset samples, generated figures)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.ppm
+*.webp
+*.heic

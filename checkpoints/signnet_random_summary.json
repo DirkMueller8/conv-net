@@ -1,0 +1,14 @@
+{
+ "run": "signnet_random",
+ "model": "signnet",
+ "split": "random",
+ "params": 1478411,
+ "lr": 0.003,
+ "epochs_run": 24,
+ "best_epoch": 16,
+ "best_val_acc": 1.0,
+ "test_acc": 0.9958828186856691,
+ "test_loss": 0.10262141409060924,
+ "train_minutes": 2.0043235650001106,
+ "gpu": "NVIDIA GeForce RTX 4070"
+}

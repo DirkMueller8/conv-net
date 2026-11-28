@@ -1,0 +1,13 @@
+# Install PyTorch with CUDA first (RTX 4070, Windows):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+# then:
+#   pip install -r requirements.txt
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorboard
+tqdm
+pillow
+grad-cam
+gradio

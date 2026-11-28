@@ -1,0 +1,37 @@
+file,class_id,description
+photo_1.png,13,Yield
+photo_2.png,33,Turn right ahead
+photo_3.png,-1,Restricted parking zone / no stopping (not in GTSRB)
+photo_4.png,13,Yield
+photo_5.png,-1,Shared pedestrian and cycle path (not in GTSRB)
+photo_6.png,28,Children crossing
+photo_7.png,-1,Pedestrian crossing (blue square; not in GTSRB)
+photo_8.png,17,No entry
+photo_9.png,18,General caution
+photo_10.png,18,General caution (with supplementary plate)
+photo_11.png,15,No vehicles
+photo_12.png,-1,Pedestrian crossing (blue square; not in GTSRB)
+photo_13.png,33,Turn right ahead
+photo_14.png,-1,Segregated cycle and pedestrian path (not in GTSRB)
+photo_15.png,-1,Sign pole with stickers (no sign)
+photo_16.png,-1,Dead end (not in GTSRB)
+photo_17.png,-1,Restricted parking zone / no stopping (not in GTSRB)
+photo_18.png,-1,Height limit 1.8 m (not in GTSRB)
+photo_19.png,29,Bicycles crossing
+photo_20.png,-1,Dead end (not in GTSRB)
+photo_21.png,17,No entry
+photo_22.png,17,No entry
+photo_23.png,-1,No stopping (faded; not in GTSRB)
+photo_24.png,27,Pedestrians
+photo_25.png,33,Turn right ahead (stickers)
+photo_26.png,37,Go straight or left
+photo_27.png,33,Turn right ahead
+photo_28.png,1,Speed limit 30 (zone sign)
+photo_29.png,29,Bicycles crossing (with supplementary plate)
+photo_30.png,15,No vehicles (fluorescent frame)
+photo_31.png,-1,No stopping (not in GTSRB)
+photo_32.png,-1,Parking (not in GTSRB)
+photo_33.png,-1,End of parking zone (not in GTSRB)
+photo_34.png,-1,Railway crossing St Andrew's cross (not in GTSRB)
+photo_35.png,-1,Weight limit 44 t (not in GTSRB)
+photo_36.png,-1,Axle load limit 11.5 t (not in GTSRB)

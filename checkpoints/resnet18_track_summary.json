@@ -1,0 +1,14 @@
+{
+ "run": "resnet18_track",
+ "model": "resnet18",
+ "split": "track",
+ "params": 11198571,
+ "lr": 0.001,
+ "epochs_run": 25,
+ "best_epoch": 20,
+ "best_val_acc": 0.9934782608695653,
+ "test_acc": 0.989390340459224,
+ "test_loss": 0.14310634232237524,
+ "train_minutes": 4.107402991666701,
+ "gpu": "NVIDIA GeForce RTX 4070"
+}

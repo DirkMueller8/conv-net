@@ -1,0 +1,14 @@
+{
+ "run": "signnet_track",
+ "model": "signnet",
+ "split": "track",
+ "params": 1478411,
+ "lr": 0.003,
+ "epochs_run": 25,
+ "best_epoch": 17,
+ "best_val_acc": 0.9978260869565218,
+ "test_acc": 0.9948535233570863,
+ "test_loss": 0.10062664206289433,
+ "train_minutes": 1.9493555816666535,
+ "gpu": "NVIDIA GeForce RTX 4070"
+}
