@@ -26,7 +26,7 @@ config:
 flowchart TD
     subgraph P1["<b>Part 1: Training and validation</b>"]
         direction TB
-        A["<b>GTSRB download</b><br/>26,640 training / 12,630 test images, 43 classes"]
+        A["<b>GTSRB download</b><br/>26.640 training / 12.630 test images, 43 classes"]
         A --> B["<b>explore.py</b><br/>resize to 48×48 px, cache as tensors"]
         B --> C["<b>Split by track</b><br/>all 30 frames of one physical sign stay together"]
         C -->|"90% of tracks"| D["<b>Training set</b><br/>augmentation: rotate, shift, brightness, blur<br/>(no horizontal flips)"]

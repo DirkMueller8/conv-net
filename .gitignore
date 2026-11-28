@@ -23,4 +23,4 @@ checkpoints/*.pt
 article/figures/40_my_photos.png
 
 # the LinkedIn article draft stays local
-article/linkedin_article.md
+article/linkedin_article.*
