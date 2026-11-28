@@ -17,3 +17,10 @@ checkpoints/*.pt
 *.ppm
 *.webp
 *.heic
+
+# ...except the generated article figures, but never the figure showing my own photos
+!article/figures/*.png
+article/figures/40_my_photos.png
+
+# the LinkedIn article draft stays local
+article/linkedin_article.md
