@@ -13,6 +13,46 @@ The dataset is the public **German Traffic Sign Recognition Benchmark (GTSRB)**:
   an honest track-based validation split, mixed-precision GPU training, evaluation, robustness tests, Grad-CAM.
 * **Part 2 – Recognition:** classify new images from the command line or in a web app, with a Grad-CAM heatmap.
 
+## How it works
+
+```mermaid
+---
+config:
+  flowchart:
+    wrappingWidth: 340
+    nodeSpacing: 40
+    rankSpacing: 45
+---
+flowchart TD
+    subgraph P1["<b>Part 1: Training and validation</b>"]
+        direction TB
+        A["<b>GTSRB download</b><br/>26,640 training / 12,630 test images, 43 classes"]
+        A --> B["<b>explore.py</b><br/>resize to 48×48 px, cache as tensors"]
+        B --> C["<b>Split by track</b><br/>all 30 frames of one physical sign stay together"]
+        C -->|"90% of tracks"| D["<b>Training set</b><br/>augmentation: rotate, shift, brightness, blur<br/>(no horizontal flips)"]
+        C -->|"10% of tracks"| E["<b>Validation set</b>"]
+        D --> F["<b>train.py</b> on the GPU<br/>SignNet or ResNet-18 · AdamW · OneCycle · bf16"]
+        E -.->|"checked after every epoch"| F
+        F -->|"save when validation accuracy improves"| G[("<b>checkpoints/signnet_track.pt</b><br/>weights + normalisation + class names")]
+        G --> H["<b>evaluate.py</b><br/>official test set, used once:<br/>accuracy, confusions, robustness"]
+        G --> I["<b>explain.py</b><br/>feature maps, filters, Grad-CAM"]
+    end
+
+    subgraph P2["<b>Part 2: Recognising new images</b>"]
+        direction TB
+        V[("<b>validated model</b>")]
+        J["<b>New image</b><br/>own photo · upload · webcam"]
+        J --> K["<b>Prepare</b><br/>crop to the sign, resize to 48×48,<br/>normalise exactly as in training"]
+        K --> L["<b>SignRecognizer</b> (inference.py)<br/>used by predict.py · app.py · real_world.py · open_set.py"]
+        V --> L
+        L --> M{"top-1 confidence<br/>≥ 50%?"}
+        M -->|"yes"| N["<b>Sign name</b><br/>+ top-5 probabilities + Grad-CAM heatmap"]
+        M -->|"no"| O["<b>'Not a sign I know'</b>"]
+    end
+
+    P1 ==>|"load"| P2
+```
+
 ## Setup
 
 ```powershell

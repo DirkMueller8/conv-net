@@ -1,0 +1,142 @@
+[
+ {
+  "threshold": 0.0,
+  "signs_accepted": 1.0,
+  "signs_accepted_and_right": 0.9948535233570863,
+  "cifar_accepted": 1.0,
+  "unknown_signs_accepted": 1.0
+ },
+ {
+  "threshold": 0.05,
+  "signs_accepted": 1.0,
+  "signs_accepted_and_right": 0.9948535233570863,
+  "cifar_accepted": 0.9993,
+  "unknown_signs_accepted": 1.0
+ },
+ {
+  "threshold": 0.1,
+  "signs_accepted": 0.9996832937450515,
+  "signs_accepted_and_right": 0.9946951702296121,
+  "cifar_accepted": 0.7505,
+  "unknown_signs_accepted": 0.8235294117647058
+ },
+ {
+  "threshold": 0.15,
+  "signs_accepted": 0.998812351543943,
+  "signs_accepted_and_right": 0.9942992874109263,
+  "cifar_accepted": 0.4094,
+  "unknown_signs_accepted": 0.5882352941176471
+ },
+ {
+  "threshold": 0.2,
+  "signs_accepted": 0.9975455265241489,
+  "signs_accepted_and_right": 0.9937450514647664,
+  "cifar_accepted": 0.2296,
+  "unknown_signs_accepted": 0.5294117647058824
+ },
+ {
+  "threshold": 0.25,
+  "signs_accepted": 0.9956452889944576,
+  "signs_accepted_and_right": 0.9927949326999208,
+  "cifar_accepted": 0.1393,
+  "unknown_signs_accepted": 0.4117647058823529
+ },
+ {
+  "threshold": 0.3,
+  "signs_accepted": 0.9931908155186064,
+  "signs_accepted_and_right": 0.9909738717339668,
+  "cifar_accepted": 0.0935,
+  "unknown_signs_accepted": 0.23529411764705882
+ },
+ {
+  "threshold": 0.35,
+  "signs_accepted": 0.9904196357878068,
+  "signs_accepted_and_right": 0.988756927949327,
+  "cifar_accepted": 0.0666,
+  "unknown_signs_accepted": 0.23529411764705882
+ },
+ {
+  "threshold": 0.4,
+  "signs_accepted": 0.98701504354711,
+  "signs_accepted_and_right": 0.9855898653998416,
+  "cifar_accepted": 0.0484,
+  "unknown_signs_accepted": 0.23529411764705882
+ },
+ {
+  "threshold": 0.45,
+  "signs_accepted": 0.9835312747426762,
+  "signs_accepted_and_right": 0.9825019794140935,
+  "cifar_accepted": 0.035,
+  "unknown_signs_accepted": 0.23529411764705882
+ },
+ {
+  "threshold": 0.5,
+  "signs_accepted": 0.9797307996832938,
+  "signs_accepted_and_right": 0.9788598574821853,
+  "cifar_accepted": 0.0255,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.55,
+  "signs_accepted": 0.9750593824228029,
+  "signs_accepted_and_right": 0.97458432304038,
+  "cifar_accepted": 0.0181,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.6,
+  "signs_accepted": 0.971021377672209,
+  "signs_accepted_and_right": 0.9707046714172605,
+  "cifar_accepted": 0.0117,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.65,
+  "signs_accepted": 0.965716547901821,
+  "signs_accepted_and_right": 0.9653998416468725,
+  "cifar_accepted": 0.0079,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.7,
+  "signs_accepted": 0.958590657165479,
+  "signs_accepted_and_right": 0.9582739509105305,
+  "cifar_accepted": 0.0049,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.75,
+  "signs_accepted": 0.9500395882818685,
+  "signs_accepted_and_right": 0.9498020585906571,
+  "cifar_accepted": 0.0037,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.8,
+  "signs_accepted": 0.9376088677751385,
+  "signs_accepted_and_right": 0.9373713380839271,
+  "cifar_accepted": 0.0016,
+  "unknown_signs_accepted": 0.17647058823529413
+ },
+ {
+  "threshold": 0.85,
+  "signs_accepted": 0.9152810768012668,
+  "signs_accepted_and_right": 0.9150435471100554,
+  "cifar_accepted": 0.0005,
+  "unknown_signs_accepted": 0.11764705882352941
+ },
+ {
+  "threshold": 0.9,
+  "signs_accepted": 0.8498812351543943,
+  "signs_accepted_and_right": 0.8496437054631829,
+  "cifar_accepted": 0.0001,
+  "unknown_signs_accepted": 0.0
+ },
+ {
+  "threshold": 0.95,
+  "signs_accepted": 0.45898653998416467,
+  "signs_accepted_and_right": 0.45898653998416467,
+  "cifar_accepted": 0.0,
+  "unknown_signs_accepted": 0.0
+ }
+]
